@@ -30,7 +30,7 @@ This project models user-item e-commerce interactions as a bipartite property gr
 ## Project Structure
 
 ```text
-UTS-Graf-Sains-Data/
+neo4j-ecommerce-graph-recsys/
 ├── UTS_GSD_Lofian Rafi Q A.ipynb   # End-to-end Neo4j, VSM, similarity & KNN notebook
 ├── dataset/
 │   ├── category_tree.csv           # Product category hierarchy
@@ -49,8 +49,8 @@ UTS-Graf-Sains-Data/
 1. **Start a local Neo4j instance** (default Bolt URI: `neo4j://127.0.0.1:7687`).
 2. **Clone the repository & install dependencies**
    ```bash
-   git clone https://github.com/lofianrafi845/UTS-Graf-Sains-Data.git
-   cd UTS-Graf-Sains-Data
+   git clone https://github.com/lofianrafi845/neo4j-ecommerce-graph-recsys.git
+   cd neo4j-ecommerce-graph-recsys
    python -m venv venv
    venv\Scripts\activate  # Windows (or: source venv/bin/activate on macOS/Linux)
    pip install -r requirements.txt pandas numpy scipy networkx matplotlib tqdm jupyter
